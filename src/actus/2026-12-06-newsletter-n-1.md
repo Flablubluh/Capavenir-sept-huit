@@ -3,6 +3,8 @@ title: Newsletter N°1
 ---
 **La lettre de nos actualités** 
 
+![](/media/WhatsApp%20Image%206.jpeg)
+
 **Première édition – Août à novembre 2026**
 
 **Une association qui grandit, des projets qui prennent vie**
