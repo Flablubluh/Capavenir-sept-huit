@@ -1,7 +1,9 @@
 ---
 title: Atelier lecture à la résidence Les Cytises
 ---
-++**Des livres, des sourires et des générations qui se rencontrent aux Cytises**++
+**++Des livres, des sourires et des générations qui se rencontrent aux Cytises++**
+
+![](/media/IMG-20261116-WA0010.jpg)
 
 Il y a des moments simples qui créent de très beaux souvenirs. C'est dans cet esprit que l'association Cap'Avenir78 a organisé un atelier lecture à la résidence Les Cytises, le 9 novembre 2026, réunissant ses jeunes adhérents et les résidents autour d'un moment de partage et de convivialité. 
 
@@ -13,6 +15,8 @@ Parce que l'éducation ne se limite pas aux apprentissages scolaires, Cap'Avenir
 
 Nous remercions chaleureusement l'équipe de la résidence Les Cytises pour son accueil et sa collaboration, ainsi que les résidents et les enfants qui ont contribué à la réussite de ce beau moment.
 
+![](/media/20261109_171745.jpg)
 
+![](/media/20261109_171742.jpg)
 
-&nbsp;
+![](/media/20261109_171738.jpg)
