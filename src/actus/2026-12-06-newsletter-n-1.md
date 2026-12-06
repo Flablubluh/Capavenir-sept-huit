@@ -13,9 +13,11 @@ Ces derniers mois ont été riches en premières expériences, en rencontres et 
 
 Merci à toutes les familles, adhérents, partenaires et bénévoles qui contribuent à faire grandir CAP’AVENIR78.
 
-                                                                                             La présidente de Cap’Avenir78                                
+```
+La présidente de Cap’Avenir78                                
 
-                                                                                                                   **Ymen ACHOUR**                                              
+                                                                                                               **Ymen ACHOUR**                                              
+```
 
 **L'accompagnement scolaire, au cœur de notre engagement**
 
